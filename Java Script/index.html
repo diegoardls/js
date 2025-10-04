@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página con JavaScript</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>¡Bienvenido a JavaScript!</h1>
+       
+        <p>Haz clic en los botones para ver la magia de JavaScript:</p>
+       
+        <!-- Ejercicio 1: Saludo simple -->
+        <button class="button-19" role="button" onclick="saludar()">1. Di Hola</button>
+       
+        <!-- Ejercicio 2: Pregunta el nombre -->
+        <button class="button-19" role="button" onclick="preguntarNombre()">2. Pregunta mi nombre</button>
+       
+        <!-- Ejercicio 3: Calculadora simple -->
+        <button class="button-19" role="button" onclick="sumarNumeros()">3. Sumar dos números</button>
+       
+        <!-- Ejercicio 4: Cambiar el contenido de la página -->
+        <button class="button-19" role="button" onclick="cambiarMensaje()">4. Cambiar mensaje</button>
+
+        <button class="button-19" role="button" onclick="calcularEdad()">5. Tu edad </button>
+        
+        <button class="button-19" role="button" onclick="CambiodeColor()">6. Cambio de color </button>
+
+        <button class="button-19" role="button" onclick="MultiplicarNumeros()">6. Multiplicacion </button>
+
+        <button class="button-19" role="button" onclick="Fecha()">7. Frecha y Hora </button>
+
+        <!-- Área para mostrar resultados -->
+        <div class="resultado" id="resultado">
+            <p id="mensaje"></p>
+        </div>
+    </div>
+
+    <!-- Vinculamos el archivo JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
